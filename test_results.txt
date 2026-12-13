@@ -2,7 +2,7 @@ TOPIC 6: BUFFER OVERFLOW DETECTION & PREVENTION - TEST RESULTS
 ==============================================================
 Assembler : MASM 32-bit (ml.exe) + Irvine32
 Platform  : Windows, Visual Studio, Debug, x86
-Team      : ARIBA ALI (CSEC231102089), EMAN FATIMA (CEC231102007)
+Name   : ARIBA ALI 
 
 STEP-BY-STEP RESULTS (actual runs)
 ----------------------------------
@@ -35,9 +35,4 @@ No  Name                              Expected                    Result
 
 SUMMARY: Passed 7 / 7, Failed 0
 
-NOTES
------
-- Screenshots are in the screenshots folder, named by step.
-- Stack addresses (ESP, buffer address) change on every run; only the differences matter.
-- Mask bits: bit0 = canary corrupted (1), bit1 = return address changed (2).
-- Simulation: the frame is a 56-byte array, not the real CPU stack.
+
