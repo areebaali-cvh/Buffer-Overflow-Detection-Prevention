@@ -2,9 +2,8 @@
 
 ## Semester Project – Topic 6
 
-### Team
 - **Ariba Ali** — CSEC231102089
-- **Eman Fatima** — CEC231102007
+  
 
 ## Project Overview
 This project demonstrates buffer-overflow detection and prevention concepts using MASM 32-bit, Irvine32, Visual Studio, Windows and x86.
