@@ -2,7 +2,7 @@
 
 ## Semester Project – Topic 6
 
-- **Ariba Ali** — CSEC231102089
+- **Ariba Ali** 
   
 
 ## Project Overview
