@@ -48,9 +48,9 @@ The suite includes normal input, empty input, tab input, a 16-byte boundary case
 ## 6. Evidence
 Screenshots are included in the `screenshots` folder. The test record notes that stack addresses can change between runs, so the differences and security results are what matter.
 
-## 7. Team
-- **Ariba Ali** — CSEC231102089
-- **Eman Fatima** — CEC231102007
+## 7. Student name 
+- **Ariba Ali* 
+  
 
 ## 8. Student Signature
 **Ariba Ali**
