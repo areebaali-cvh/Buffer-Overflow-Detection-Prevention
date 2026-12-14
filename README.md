@@ -1,38 +1,40 @@
-# Buffer Overflow Detection & Prevention
+# Buffer Overflow Detection & Prevention System
 
-## Semester Project – Topic 6
+**Semester Project**  
+**Author: ARIBA**
 
-- **Ariba Ali** 
-  
-
-## Project Overview
-This project demonstrates buffer-overflow detection and prevention concepts using MASM 32-bit, Irvine32, Visual Studio, Windows and x86.
+## Overview
+This academic project demonstrates buffer-overflow detection and prevention concepts through a Windows C++ GUI and a 32-bit MASM assembly simulation.
 
 ## Features
-- Input validation
-- Protected buffer copying
-- Controlled unsafe demonstration
-- Canary and return-address monitoring
-- Security/risk reporting
-- Automated testing
-- Step-by-step screenshots
+- Input validation and protected buffer-copy logic
+- Controlled unsafe-mode demonstration in a simulated memory frame
+- Canary and return-address marker monitoring
+- Security status and risk reporting in the GUI
+- Interactive assembly demonstration and automated test suite
+- Screenshots documenting the recorded project runs
 
-## Technologies
+## Technology
+- C++ / Win32 GUI
 - MASM 32-bit (`ml.exe`)
-- Irvine32
-- C/C++
-- Visual Studio
-- Windows
-- x86 / Win32
+- Irvine32 library
+- Visual Studio on Windows (x86/Win32 configuration for MASM)
 
-## Documentation
-- [Installation & Setup Guide](INSTALLATION_AND_SETUP_GUIDE.md)
-- [Detailed Project Documentation](DETAILED_PROJECT_DOCUMENTATION.md)
-- [Authors & Signature](AUTHORS.md)
-- [Test Results](test-results/test_results.txt)
+## Repository contents
+- `BufferOverflowGUI/` — Windows GUI source and Visual Studio project
+- `Buffer_Overflow_Project/` — MASM source, project file, and Irvine32 support files
+- `screenshots/` — project execution evidence
+- `test-results/test_results.txt` — recorded test output
+- `DOCUMENTATION.md` and `DETAILED_PROJECT_DOCUMENTATION.md` — project explanation
+- `INSTALLATION_AND_SETUP_GUIDE.md` — setup and run instructions
+- `AUTHORS.md` — author and typed signature
+- `LICENSE` — MIT license for original project materials
 
-## Testing
-The recorded automated suite passed **7/7 tests**.
+## Test record
+The included test log records **7 passed / 0 failed** for the MASM automated suite. This is the supplied run record; results may vary if the project is rebuilt or modified.
 
-## Student Signature
-**Ariba Ali**
+## Important scope note
+The unsafe demonstration operates on a simulated byte-array frame. It does not overwrite the operating system's real stack, change a real return address, or execute an exploit. The included GUI visualizes input validation and buffer-safety decisions.
+
+## Setup
+See [Installation & Setup Guide](INSTALLATION_AND_SETUP_GUIDE.md).
