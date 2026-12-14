@@ -1,11 +1,8 @@
-# Authors
+# Author
 
-## Project 
+**Name:** ARIBA
 
-### Ariba Ali
-Student ID: CSEC231102089
-
-**Signature:** Ariba Ali
+**Signature:** ARIBA
 
 ## Project
-Buffer Overflow Detection & Prevention 
+Buffer Overflow Detection & Prevention System
